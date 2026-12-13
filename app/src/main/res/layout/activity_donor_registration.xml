@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4FAF9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❤️ Donor Registration"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#008F83"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your kindness can give someone another tomorrow."
+            android:textSize="15sp"
+            android:textColor="#60777B"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Personal Information"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorAge"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Age"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorCity"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="City"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Login Password"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Create Password"
+            android:inputType="textPassword"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etDonorConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Donation Preferences"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select the organs or tissues you wish to express an interest in donating:"
+            android:textColor="#60777B"
+            android:textSize="14sp"/>
+
+        <CheckBox
+            android:id="@+id/cbHeart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heart"/>
+
+        <CheckBox
+            android:id="@+id/cbKidney"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kidneys"/>
+
+        <CheckBox
+            android:id="@+id/cbLiver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Liver"/>
+
+        <CheckBox
+            android:id="@+id/cbLungs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lungs"/>
+
+        <CheckBox
+            android:id="@+id/cbPancreas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pancreas"/>
+
+        <CheckBox
+            android:id="@+id/cbCornea"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Corneas"/>
+
+        <CheckBox
+            android:id="@+id/cbSkin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Skin"/>
+
+        <CheckBox
+            android:id="@+id/cbBone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bone"/>
+
+        <CheckBox
+            android:id="@+id/cbConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I understand this is an expression of donation interest, not legal authorization or a confirmed donation."
+            android:textColor="#18323D"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitDonor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SUBMIT REGISTRATION"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#008F83"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="25dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4FAF9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🤍 Recipient Registration"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#D66D78"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Every life deserves hope. Let us help you take the next step."
+            android:textSize="15sp"
+            android:textColor="#60777B"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Personal Information"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientAge"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Age"
+            android:inputType="number"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientCity"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="City"
+            android:inputType="textCapWords"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Login Password"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Create Password (minimum 8 characters)"
+            android:inputType="textPassword"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etRecipientConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organ / Tissue Required"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgRequiredOrgan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbHeart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Heart"/>
+
+            <RadioButton
+                android:id="@+id/rbKidney"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kidney"/>
+
+            <RadioButton
+                android:id="@+id/rbLiver"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Liver"/>
+
+            <RadioButton
+                android:id="@+id/rbLungs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lungs"/>
+
+            <RadioButton
+                android:id="@+id/rbPancreas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pancreas"/>
+
+            <RadioButton
+                android:id="@+id/rbCornea"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cornea"/>
+
+            <RadioButton
+                android:id="@+id/rbBone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bone"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hospital Information"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etHospital"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Hospital Name"
+            android:inputType="textCapWords"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Doctor Name (Optional)"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"/>
+
+        <CheckBox
+            android:id="@+id/cbRecipientConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I agree to the use of my information for this project and understand that this is not an official transplant registration or medical waiting list."
+            android:textColor="#18323D"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitRecipient"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SUBMIT REGISTRATION"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#D66D78"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="25dp"/>
+
+    </LinearLayout>
+</ScrollView>

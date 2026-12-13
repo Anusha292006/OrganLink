@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4FAF9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️"
+            android:textSize="65sp"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OrganLink"
+            android:textColor="#008F83"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Connecting Lives, Spreading Hope"
+            android:textColor="#536B70"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="One decision can give someone another tomorrow."
+            android:textColor="#008F83"
+            android:textStyle="italic"
+            android:textSize="17sp"
+            android:gravity="center"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="35dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to OrganLink"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#18323D"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How would you like to continue?"
+            android:textSize="15sp"
+            android:textColor="#60777B"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnDonor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="❤️ DONOR REGISTRATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#008F83"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnDonorLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🔐 DONOR LOGIN"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#287B73"
+            android:layout_marginBottom="18dp"/>
+
+        <Button
+            android:id="@+id/btnRecipient"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🤍 RECIPIENT REGISTRATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E47777"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnRecipientLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🔐 RECIPIENT LOGIN"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C45D6B"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Every life matters. Every act of kindness counts."
+            android:textColor="#60777B"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
